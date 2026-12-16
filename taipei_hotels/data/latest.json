@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "generated_at": "2026-12-15 19:35 UTC",
+ "generated_at": "2026-12-16 11:45 UTC",
  "hotel_list_generated_at": "2026-04-15T18:24:44.538Z",
  "hotels": {
   "g13806497-d1201244": {
@@ -54,81 +54,73 @@
  },
  "prices": {
   "g13806497-d1201244": {
-   "2026-12-15": {
-    "price": 177.0,
-    "provider": "Agoda.com"
-   },
    "2026-12-16": {
-    "price": 142.0,
+    "price": 147.0,
     "provider": "Agoda.com"
    },
    "2026-12-17": {
-    "price": 141.0,
+    "price": 142.0,
     "provider": "Agoda.com"
    },
    "2026-12-18": {
-    "price": 151.0,
+    "price": 156.0,
     "provider": "Agoda.com"
    },
    "2026-12-19": {
-    "price": 272.0,
+    "price": 271.0,
     "provider": "Agoda.com"
    },
    "2026-12-20": {
-    "price": 141.0,
+    "price": 147.0,
     "provider": "Agoda.com"
    },
    "2026-12-21": {
-    "price": 141.0,
-    "provider": "Agoda.com"
+    "price": 151.0,
+    "provider": "Vio.com"
    },
    "2026-12-22": {
-    "price": 140.0,
+    "price": 149.0,
     "provider": "Agoda.com"
    },
    "2026-12-23": {
-    "price": 136.0,
+    "price": 141.0,
     "provider": "Vio.com"
    },
    "2026-12-24": {
-    "price": 141.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-25": {
-    "price": 222.0,
+    "price": 156.0,
     "provider": "Agoda.com"
    },
    "2026-12-26": {
-    "price": 221.0,
+    "price": 222.0,
     "provider": "Agoda.com"
    },
    "2026-12-27": {
-    "price": 141.0,
+    "price": 185.0,
     "provider": "Agoda.com"
    },
    "2026-12-28": {
-    "price": 141.0,
+    "price": 153.0,
     "provider": "Agoda.com"
    },
    "2026-12-29": {
-    "price": 163.0,
-    "provider": "Vio.com"
+    "price": 156.0,
+    "provider": "Agoda.com"
    },
    "2026-12-30": {
     "price": 141.0,
     "provider": "Agoda.com"
    },
    "2026-12-31": {
-    "price": 222.0,
+    "price": 241.0,
     "provider": "Agoda.com"
    },
    "2027-01-01": {
-    "price": 222.0,
+    "price": 241.0,
     "provider": "Agoda.com"
    },
    "2027-01-02": {
-    "price": 175.0,
-    "provider": "Vio.com"
+    "price": 183.0,
+    "provider": "Trip.com"
    },
    "2027-01-03": {
     "price": 103.0,
@@ -139,7 +131,7 @@
     "provider": "Vio.com"
    },
    "2027-01-05": {
-    "price": 98.0,
+    "price": 97.0,
     "provider": "Vio.com"
    },
    "2027-01-06": {
@@ -147,31 +139,31 @@
     "provider": "Trip.com"
    },
    "2027-01-07": {
-    "price": 98.0,
-    "provider": "Vio.com"
+    "price": 107.0,
+    "provider": "Trip.com"
    },
    "2027-01-08": {
     "price": 99.0,
     "provider": "Vio.com"
    },
    "2027-01-09": {
-    "price": 152.0,
-    "provider": "Vio.com"
+    "price": 167.0,
+    "provider": "Trip.com"
    },
    "2027-01-10": {
-    "price": 98.0,
-    "provider": "Vio.com"
+    "price": 107.0,
+    "provider": "Trip.com"
    },
    "2027-01-11": {
-    "price": 98.0,
-    "provider": "Vio.com"
+    "price": 107.0,
+    "provider": "Trip.com"
    },
    "2027-01-12": {
-    "price": 102.0,
-    "provider": "Vio.com"
+    "price": 111.0,
+    "provider": "Agoda.com"
    },
    "2027-01-13": {
-    "price": 98.0,
+    "price": 97.0,
     "provider": "Vio.com"
    },
    "2027-01-14": {
@@ -179,97 +171,93 @@
     "provider": "Trip.com"
    },
    "2027-01-15": {
-    "price": 100.0,
+    "price": 118.0,
     "provider": "Vio.com"
    },
    "2027-01-16": {
-    "price": 152.0,
-    "provider": "Vio.com"
+    "price": 167.0,
+    "provider": "Trip.com"
    },
    "2027-01-17": {
-    "price": 98.0,
+    "price": 97.0,
     "provider": "Vio.com"
    }
   },
   "g13806900-d1416364": {
-   "2026-12-15": {
-    "price": 1043.0,
+   "2026-12-16": {
+    "price": 750.0,
     "provider": "Vio.com"
    },
-   "2026-12-16": {
-    "price": 579.0,
-    "provider": "Trip.com"
-   },
    "2026-12-17": {
-    "price": 480.0,
-    "provider": "Trip.com"
+    "price": 513.0,
+    "provider": "Vio.com"
    },
    "2026-12-18": {
-    "price": 605.0,
+    "price": 604.0,
     "provider": "Vio.com"
    },
    "2026-12-19": {
-    "price": 877.0,
+    "price": 876.0,
     "provider": "Vio.com"
    },
    "2026-12-20": {
-    "price": 756.0,
-    "provider": "Vio.com"
+    "price": 830.0,
+    "provider": "Agoda.com"
    },
    "2026-12-21": {
-    "price": 484.0,
+    "price": 483.0,
     "provider": "Vio.com"
    },
    "2026-12-22": {
-    "price": 454.0,
+    "price": 453.0,
     "provider": "Vio.com"
    },
    "2026-12-23": {
-    "price": 514.0,
+    "price": 498.0,
     "provider": "Vio.com"
    },
    "2026-12-24": {
-    "price": 665.0,
+    "price": 664.0,
     "provider": "Vio.com"
    },
    "2026-12-25": {
-    "price": 831.0,
+    "price": 830.0,
     "provider": "Vio.com"
    },
    "2026-12-26": {
-    "price": 930.0,
-    "provider": "Trip.com"
+    "price": 845.0,
+    "provider": "Vio.com"
    },
    "2026-12-27": {
-    "price": 1150.0,
-    "provider": "Agoda.com"
+    "price": 1042.0,
+    "provider": "Vio.com"
    },
    "2026-12-28": {
-    "price": 1500.0,
-    "provider": "Mandarin Oriental"
+    "price": 2536.0,
+    "provider": "Vio.com"
    },
    "2026-12-29": {
-    "price": 933.0,
-    "provider": "Mandarin Oriental"
+    "price": 1208.0,
+    "provider": "Vio.com"
    },
    "2026-12-30": {
-    "price": 665.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-31": {
-    "price": 1648.0,
-    "provider": "Vio.com"
-   },
-   "2027-01-01": {
-    "price": 665.0,
-    "provider": "Vio.com"
-   },
-   "2027-01-02": {
     "price": 730.0,
     "provider": "Agoda.com"
    },
+   "2026-12-31": {
+    "price": 1645.0,
+    "provider": "Vio.com"
+   },
+   "2027-01-01": {
+    "price": 664.0,
+    "provider": "Vio.com"
+   },
+   "2027-01-02": {
+    "price": 664.0,
+    "provider": "Vio.com"
+   },
    "2027-01-03": {
-    "price": 378.0,
+    "price": 362.0,
     "provider": "Vio.com"
    },
    "2027-01-04": {
@@ -277,190 +265,182 @@
     "provider": "Trip.com"
    },
    "2027-01-05": {
-    "price": 448.0,
-    "provider": "Trip.com"
+    "price": 392.0,
+    "provider": "Vio.com"
    },
    "2027-01-06": {
-    "price": 348.0,
+    "price": 362.0,
     "provider": "Vio.com"
    },
    "2027-01-07": {
-    "price": 681.0,
-    "provider": "Trip.com"
+    "price": 574.0,
+    "provider": "Vio.com"
    },
    "2027-01-08": {
-    "price": 851.0,
-    "provider": "Mandarin Oriental"
+    "price": 574.0,
+    "provider": "Vio.com"
    },
    "2027-01-09": {
-    "price": 1088.0,
+    "price": 1011.0,
     "provider": "Vio.com"
    },
    "2027-01-10": {
-    "price": 847.0,
+    "price": 876.0,
     "provider": "Vio.com"
    },
    "2027-01-11": {
-    "price": 529.0,
+    "price": 483.0,
     "provider": "Vio.com"
    },
    "2027-01-12": {
-    "price": 482.0,
-    "provider": "Trip.com"
+    "price": 483.0,
+    "provider": "Mandarin Oriental"
    },
    "2027-01-13": {
-    "price": 432.0,
-    "provider": "Trip.com"
+    "price": 434.0,
+    "provider": "Mandarin Oriental"
    },
    "2027-01-14": {
-    "price": 423.0,
-    "provider": "Vio.com"
+    "price": 465.0,
+    "provider": "Trip.com"
    },
    "2027-01-15": {
     "price": 423.0,
     "provider": "Vio.com"
    },
    "2027-01-16": {
-    "price": 469.0,
+    "price": 468.0,
     "provider": "Vio.com"
    },
    "2027-01-17": {
-    "price": 529.0,
+    "price": 543.0,
     "provider": "Vio.com"
    }
   },
   "g13808515-d1879542": {
-   "2026-12-15": {
-    "price": 650.0,
-    "provider": "Vio.com"
-   },
    "2026-12-16": {
-    "price": 514.0,
+    "price": 543.0,
     "provider": "Vio.com"
    },
    "2026-12-17": {
-    "price": 559.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-18": {
-    "price": 514.0,
+    "price": 589.0,
     "provider": "Vio.com"
    },
    "2026-12-19": {
-    "price": 695.0,
-    "provider": "Vio.com"
+    "price": 748.0,
+    "provider": "WHotels.com"
    },
    "2026-12-20": {
-    "price": 620.0,
+    "price": 589.0,
     "provider": "Vio.com"
    },
    "2026-12-21": {
-    "price": 529.0,
+    "price": 528.0,
     "provider": "Vio.com"
    },
    "2026-12-22": {
-    "price": 620.0,
+    "price": 619.0,
     "provider": "Vio.com"
    },
    "2026-12-23": {
-    "price": 635.0,
+    "price": 634.0,
     "provider": "Vio.com"
    },
    "2026-12-24": {
-    "price": 847.0,
+    "price": 876.0,
     "provider": "Vio.com"
    },
-   "2026-12-26": {
-    "price": 892.0,
+   "2026-12-25": {
+    "price": 891.0,
     "provider": "Vio.com"
    },
    "2026-12-27": {
-    "price": 650.0,
-    "provider": "Vio.com"
+    "price": 713.0,
+    "provider": "Agoda.com"
    },
    "2026-12-28": {
-    "price": 695.0,
+    "price": 694.0,
     "provider": "Vio.com"
    },
    "2026-12-29": {
-    "price": 877.0,
+    "price": 876.0,
     "provider": "Vio.com"
    },
    "2026-12-30": {
-    "price": 847.0,
+    "price": 845.0,
     "provider": "Vio.com"
    },
    "2026-12-31": {
-    "price": 1996.0,
+    "price": 1993.0,
     "provider": "WHotels.com"
    },
    "2027-01-01": {
-    "price": 650.0,
-    "provider": "Vio.com"
+    "price": 680.0,
+    "provider": "Agoda.com"
    },
    "2027-01-02": {
-    "price": 469.0,
-    "provider": "Vio.com"
+    "price": 514.0,
+    "provider": "Agoda.com"
    },
    "2027-01-03": {
-    "price": 382.0,
-    "provider": "Trip.com"
+    "price": 347.0,
+    "provider": "Vio.com"
    },
    "2027-01-04": {
-    "price": 333.0,
-    "provider": "Vio.com"
+    "price": 365.0,
+    "provider": "WHotels.com"
    },
    "2027-01-05": {
     "price": 317.0,
     "provider": "Vio.com"
    },
    "2027-01-06": {
-    "price": 333.0,
-    "provider": "Vio.com"
+    "price": 365.0,
+    "provider": "WHotels.com"
    },
    "2027-01-07": {
-    "price": 317.0,
-    "provider": "Vio.com"
+    "price": 348.0,
+    "provider": "Agoda.com"
    },
    "2027-01-08": {
-    "price": 408.0,
-    "provider": "Vio.com"
+    "price": 448.0,
+    "provider": "Agoda.com"
    },
    "2027-01-09": {
     "price": 415.0,
-    "provider": "Trip.com"
+    "provider": "WHotels.com"
    },
    "2027-01-10": {
     "price": 317.0,
     "provider": "Vio.com"
    },
    "2027-01-11": {
-    "price": 349.0,
-    "provider": "WHotels.com"
+    "price": 347.0,
+    "provider": "Vio.com"
    },
    "2027-01-12": {
-    "price": 333.0,
-    "provider": "Vio.com"
+    "price": 365.0,
+    "provider": "WHotels.com"
    },
    "2027-01-13": {
-    "price": 317.0,
-    "provider": "Vio.com"
+    "price": 348.0,
+    "provider": "Agoda.com"
    },
    "2027-01-14": {
-    "price": 317.0,
-    "provider": "Vio.com"
+    "price": 348.0,
+    "provider": "Agoda.com"
    },
    "2027-01-15": {
-    "price": 348.0,
-    "provider": "Vio.com"
+    "price": 382.0,
+    "provider": "WHotels.com"
    },
    "2027-01-16": {
-    "price": 363.0,
+    "price": 362.0,
     "provider": "Vio.com"
    },
    "2027-01-17": {
-    "price": 317.0,
-    "provider": "Vio.com"
+    "price": 348.0,
+    "provider": "Agoda.com"
    }
   },
   "g13808515-d306447": {
@@ -472,49 +452,45 @@
     "price": 332.0,
     "provider": "Agoda.com"
    },
+   "2026-12-18": {
+    "price": 567.0,
+    "provider": "Booking.com"
+   },
    "2026-12-19": {
-    "price": 553.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-20": {
-    "price": 372.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-21": {
-    "price": 372.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-22": {
-    "price": 372.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-23": {
-    "price": 372.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-24": {
-    "price": 493.0,
-    "provider": "Vio.com"
-   },
-   "2026-12-25": {
-    "price": 679.0,
+    "price": 552.0,
     "provider": "Agoda.com"
    },
-   "2026-12-26": {
-    "price": 739.0,
+   "2026-12-20": {
+    "price": 356.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-21": {
+    "price": 356.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-22": {
+    "price": 356.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-23": {
+    "price": 356.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-24": {
+    "price": 492.0,
     "provider": "Agoda.com"
    },
    "2026-12-28": {
-    "price": 440.0,
-    "provider": "Agoda.com"
+    "price": 441.0,
+    "provider": "Vio.com"
    },
    "2026-12-29": {
-    "price": 484.0,
-    "provider": "Agoda.com"
+    "price": 441.0,
+    "provider": "Vio.com"
    },
    "2026-12-30": {
-    "price": 501.0,
-    "provider": "Agoda.com"
+    "price": 524.0,
+    "provider": "Trip.com"
    },
    "2027-01-01": {
     "price": 389.0,
@@ -549,7 +525,7 @@
     "provider": "Trip.com"
    },
    "2027-01-09": {
-    "price": 512.0,
+    "price": 507.0,
     "provider": "Trip.com"
    },
    "2027-01-10": {
@@ -557,7 +533,7 @@
     "provider": "Trip.com"
    },
    "2027-01-11": {
-    "price": 397.0,
+    "price": 389.0,
     "provider": "Trip.com"
    },
    "2027-01-12": {
@@ -565,8 +541,8 @@
     "provider": "Agoda.com"
    },
    "2027-01-13": {
-    "price": 452.0,
-    "provider": "Agoda.com"
+    "price": 495.0,
+    "provider": "Trip.com"
    },
    "2027-01-14": {
     "price": 274.0,
@@ -586,199 +562,191 @@
    }
   },
   "g13808671-d301429": {
-   "2026-12-15": {
-    "price": 322.0,
-    "provider": "Agoda.com"
-   },
    "2026-12-16": {
-    "price": 185.0,
+    "price": 194.0,
     "provider": "Trip.com"
    },
    "2026-12-17": {
-    "price": 185.0,
+    "price": 187.0,
     "provider": "Trip.com"
    },
    "2026-12-18": {
-    "price": 388.0,
-    "provider": "Trip.com"
+    "price": 373.0,
+    "provider": "Agoda.com"
    },
    "2026-12-19": {
-    "price": 652.0,
+    "price": 603.0,
     "provider": "Agoda.com"
    },
    "2026-12-20": {
-    "price": 281.0,
+    "price": 257.0,
     "provider": "Agoda.com"
    },
    "2026-12-21": {
-    "price": 185.0,
+    "price": 187.0,
     "provider": "Trip.com"
    },
    "2026-12-22": {
-    "price": 217.0,
+    "price": 249.0,
     "provider": "Agoda.com"
+   },
+   "2026-12-23": {
+    "price": 346.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-24": {
+    "price": 399.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-25": {
+    "price": 660.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-26": {
+    "price": 660.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-27": {
+    "price": 301.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-28": {
+    "price": 301.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-29": {
+    "price": 301.0,
+    "provider": "Agoda.com"
+   },
+   "2026-12-30": {
+    "price": 459.0,
+    "provider": "Agoda.com"
+   },
+   "2027-01-01": {
+    "price": 541.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-02": {
+    "price": 295.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-03": {
+    "price": 184.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-04": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-05": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-06": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-07": {
+    "price": 172.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-08": {
+    "price": 192.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-09": {
+    "price": 1110.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-10": {
+    "price": 194.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-11": {
+    "price": 172.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-12": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-13": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-14": {
+    "price": 182.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-15": {
+    "price": 203.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-16": {
+    "price": 196.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-17": {
+    "price": 172.0,
+    "provider": "Trip.com"
+   }
+  },
+  "g13811269-d8398891": {
+   "2026-12-16": {
+    "price": 374.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-17": {
+    "price": 326.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-18": {
+    "price": 411.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-20": {
+    "price": 326.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-21": {
+    "price": 342.0,
+    "provider": "Trip.com"
+   },
+   "2026-12-22": {
+    "price": 326.0,
+    "provider": "Trip.com"
    },
    "2026-12-23": {
     "price": 342.0,
     "provider": "Trip.com"
    },
    "2026-12-24": {
-    "price": 447.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-25": {
-    "price": 653.0,
+    "price": 392.0,
     "provider": "Trip.com"
-   },
-   "2026-12-26": {
-    "price": 653.0,
-    "provider": "Trip.com"
-   },
-   "2026-12-27": {
-    "price": 322.0,
-    "provider": "Agoda.com"
    },
    "2026-12-28": {
-    "price": 343.0,
+    "price": 374.0,
     "provider": "Trip.com"
    },
    "2026-12-29": {
-    "price": 343.0,
+    "price": 382.0,
     "provider": "Trip.com"
    },
    "2026-12-30": {
-    "price": 433.0,
-    "provider": "Agoda.com"
-   },
-   "2027-01-01": {
-    "price": 535.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-02": {
-    "price": 323.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-03": {
-    "price": 182.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-04": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-05": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-06": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-07": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-08": {
-    "price": 190.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-09": {
-    "price": 1097.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-10": {
-    "price": 192.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-11": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-12": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-13": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-14": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-15": {
-    "price": 200.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-16": {
-    "price": 204.0,
-    "provider": "Trip.com"
-   },
-   "2027-01-17": {
-    "price": 180.0,
-    "provider": "Trip.com"
-   }
-  },
-  "g13811269-d8398891": {
-   "2026-12-15": {
-    "price": 337.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-16": {
-    "price": 322.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-17": {
-    "price": 267.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-18": {
-    "price": 296.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-20": {
-    "price": 267.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-21": {
-    "price": 322.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-22": {
-    "price": 267.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-23": {
-    "price": 280.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-24": {
-    "price": 322.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-27": {
-    "price": 337.0,
-    "provider": "Agoda.com"
-   },
-   "2026-12-28": {
-    "price": 341.0,
-    "provider": "Trip.com"
-   },
-   "2026-12-29": {
-    "price": 381.0,
+    "price": 382.0,
     "provider": "Trip.com"
    },
    "2026-12-31": {
     "price": 788.0,
-    "provider": "Agoda.com"
+    "provider": "Booking.com"
    },
    "2027-01-01": {
-    "price": 478.0,
+    "price": 479.0,
     "provider": "Trip.com"
    },
    "2027-01-02": {
-    "price": 275.0,
-    "provider": "Agoda.com"
+    "price": 322.0,
+    "provider": "Trip.com"
    },
    "2027-01-03": {
     "price": 322.0,
@@ -797,16 +765,16 @@
     "provider": "Trip.com"
    },
    "2027-01-08": {
-    "price": 246.0,
-    "provider": "Agoda.com"
+    "price": 311.0,
+    "provider": "Trip.com"
    },
    "2027-01-09": {
-    "price": 319.0,
-    "provider": "Agoda.com"
+    "price": 370.0,
+    "provider": "Trip.com"
    },
    "2027-01-10": {
-    "price": 319.0,
-    "provider": "Agoda.com"
+    "price": 370.0,
+    "provider": "Trip.com"
    },
    "2027-01-11": {
     "price": 351.0,
@@ -830,7 +798,7 @@
    },
    "2027-01-16": {
     "price": 352.0,
-    "provider": "Agoda.com"
+    "provider": "Booking.com"
    },
    "2027-01-17": {
     "price": 307.0,
