@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "generated_at": "2026-12-25 06:09 UTC",
+ "generated_at": "2026-12-26 05:58 UTC",
  "hotel_list_generated_at": "2026-04-15T18:24:44.538Z",
  "hotels": {
   "g13806497-d1201244": {
@@ -55,55 +55,55 @@
  "prices": {
   "g13806497-d1201244": {
    "2026-12-26": {
-    "price": 317.0,
-    "provider": "Prestigia.com"
+    "price": 316.0,
+    "provider": "ZenHotels.com"
    },
    "2026-12-27": {
-    "price": 241.0,
-    "provider": "Prestigia.com"
+    "price": 235.0,
+    "provider": "ZenHotels.com"
    },
    "2026-12-28": {
-    "price": 235.0,
+    "price": 236.0,
     "provider": "Prestigia.com"
    },
    "2026-12-29": {
     "price": 194.0,
-    "provider": "StayForLong"
+    "provider": "Prestigia.com"
    },
    "2026-12-30": {
-    "price": 169.0,
-    "provider": "Vio.com"
+    "price": 178.0,
+    "provider": "Prestigia.com"
    },
    "2026-12-31": {
-    "price": 283.0,
+    "price": 285.0,
     "provider": "Prestigia.com"
    },
    "2027-01-01": {
-    "price": 263.0,
-    "provider": "StayForLong"
+    "price": 283.0,
+    "provider": "Prestigia.com"
    },
    "2027-01-02": {
-    "price": 171.0,
+    "price": 172.0,
     "provider": "StayForLong"
    },
    "2027-01-03": {
-    "price": 110.0,
-    "provider": "Vio.com"
+    "price": 111.0,
+    "provider": "StayForLong"
    },
    "2027-01-04": {
     "price": 120.0,
     "provider": "StayForLong"
    },
    "2027-01-05": {
-    "price": 111.0,
+    "price": 112.0,
     "provider": "StayForLong"
    },
    "2027-01-06": {
-    "price": 111.0,
+    "price": 112.0,
     "provider": "StayForLong"
    },
    "2027-01-07": {
-    "price": 118.0,
+    "price": 125.0,
     "provider": "StayForLong"
    },
    "2027-01-08": {
@@ -111,27 +111,27 @@
     "provider": "KLOOK"
    },
    "2027-01-09": {
-    "price": 161.0,
-    "provider": "Vio.com"
+    "price": 153.0,
+    "provider": "StayForLong"
    },
    "2027-01-10": {
     "price": 112.0,
     "provider": "StayForLong"
    },
    "2027-01-11": {
-    "price": 119.0,
+    "price": 124.0,
     "provider": "StayForLong"
    },
    "2027-01-12": {
-    "price": 117.0,
-    "provider": "Vio.com"
+    "price": 118.0,
+    "provider": "StayForLong"
    },
    "2027-01-13": {
-    "price": 109.0,
+    "price": 113.0,
     "provider": "StayForLong"
    },
    "2027-01-14": {
-    "price": 117.0,
+    "price": 122.0,
     "provider": "StayForLong"
    },
    "2027-01-15": {
@@ -139,7 +139,7 @@
     "provider": "StayForLong"
    },
    "2027-01-16": {
-    "price": 168.0,
+    "price": 174.0,
     "provider": "StayForLong"
    },
    "2027-01-17": {
@@ -148,20 +148,28 @@
    }
   },
   "g13806900-d1416364": {
+   "2026-12-26": {
+    "price": 831.0,
+    "provider": "Prestigia.com"
+   },
+   "2026-12-27": {
+    "price": 1114.0,
+    "provider": "Prestigia.com"
+   },
    "2026-12-28": {
-    "price": 984.0,
-    "provider": "Mandarin Oriental"
+    "price": 1429.0,
+    "provider": "Prestigia.com"
    },
    "2026-12-29": {
-    "price": 1228.0,
-    "provider": "Priceline"
+    "price": 976.0,
+    "provider": "Prestigia.com"
    },
    "2026-12-30": {
     "price": 765.0,
     "provider": "Prestigia.com"
    },
    "2026-12-31": {
-    "price": 1574.0,
+    "price": 1501.0,
     "provider": "Prestigia.com"
    },
    "2027-01-01": {
@@ -173,11 +181,11 @@
     "provider": "Prestigia.com"
    },
    "2027-01-03": {
-    "price": 344.0,
-    "provider": "ZenHotels.com"
+    "price": 318.0,
+    "provider": "Prestigia.com"
    },
    "2027-01-04": {
-    "price": 303.0,
+    "price": 318.0,
     "provider": "Prestigia.com"
    },
    "2027-01-05": {
@@ -189,31 +197,31 @@
     "provider": "Prestigia.com"
    },
    "2027-01-07": {
-    "price": 361.0,
+    "price": 346.0,
     "provider": "Prestigia.com"
    },
    "2027-01-08": {
-    "price": 751.0,
+    "price": 606.0,
     "provider": "Prestigia.com"
    },
    "2027-01-09": {
-    "price": 910.0,
+    "price": 881.0,
     "provider": "Prestigia.com"
    },
    "2027-01-10": {
-    "price": 563.0,
-    "provider": "Prestigia.com"
+    "price": 574.0,
+    "provider": "Vio.com"
    },
    "2027-01-11": {
     "price": 462.0,
     "provider": "Prestigia.com"
    },
    "2027-01-12": {
-    "price": 505.0,
+    "price": 491.0,
     "provider": "Prestigia.com"
    },
    "2027-01-13": {
-    "price": 419.0,
+    "price": 404.0,
     "provider": "Prestigia.com"
    },
    "2027-01-14": {
@@ -221,53 +229,49 @@
     "provider": "Prestigia.com"
    },
    "2027-01-15": {
-    "price": 361.0,
+    "price": 346.0,
     "provider": "Prestigia.com"
    },
    "2027-01-16": {
-    "price": 361.0,
+    "price": 375.0,
     "provider": "Prestigia.com"
    },
    "2027-01-17": {
-    "price": 491.0,
+    "price": 476.0,
     "provider": "Prestigia.com"
    }
   },
   "g13808515-d1879542": {
-   "2026-12-25": {
-    "price": 848.0,
-    "provider": "StayForLong"
-   },
    "2026-12-26": {
-    "price": 866.0,
-    "provider": "ZenHotels.com"
+    "price": 848.0,
+    "provider": "Vio.com"
    },
    "2026-12-27": {
     "price": 665.0,
     "provider": "ZenHotels.com"
    },
    "2026-12-28": {
-    "price": 666.0,
+    "price": 667.0,
     "provider": "StayForLong"
    },
    "2026-12-29": {
-    "price": 878.0,
+    "price": 879.0,
     "provider": "StayForLong"
    },
    "2026-12-30": {
     "price": 848.0,
-    "provider": "StayForLong"
+    "provider": "Vio.com"
    },
    "2026-12-31": {
-    "price": 1998.0,
+    "price": 2000.0,
     "provider": "WHotels.com"
    },
    "2027-01-01": {
-    "price": 620.0,
+    "price": 651.0,
     "provider": "Vio.com"
    },
    "2027-01-02": {
-    "price": 424.0,
+    "price": 440.0,
     "provider": "StayForLong"
    },
    "2027-01-03": {
@@ -275,56 +279,56 @@
     "provider": "StayForLong"
    },
    "2027-01-04": {
-    "price": 272.0,
-    "provider": "Vio.com"
-   },
-   "2027-01-05": {
     "price": 288.0,
     "provider": "StayForLong"
    },
+   "2027-01-05": {
+    "price": 273.0,
+    "provider": "StayForLong"
+   },
    "2027-01-06": {
-    "price": 287.0,
-    "provider": "Vio.com"
+    "price": 288.0,
+    "provider": "StayForLong"
    },
    "2027-01-07": {
     "price": 288.0,
     "provider": "StayForLong"
    },
    "2027-01-08": {
-    "price": 333.0,
+    "price": 319.0,
     "provider": "StayForLong"
    },
    "2027-01-09": {
     "price": 409.0,
-    "provider": "StayForLong"
+    "provider": "Vio.com"
    },
    "2027-01-10": {
-    "price": 318.0,
+    "price": 288.0,
     "provider": "StayForLong"
    },
    "2027-01-11": {
-    "price": 469.0,
+    "price": 394.0,
     "provider": "StayForLong"
    },
    "2027-01-12": {
-    "price": 318.0,
+    "price": 319.0,
     "provider": "StayForLong"
    },
    "2027-01-13": {
-    "price": 363.0,
-    "provider": "Vio.com"
+    "price": 394.0,
+    "provider": "StayForLong"
    },
    "2027-01-14": {
     "price": 394.0,
     "provider": "StayForLong"
    },
    "2027-01-15": {
-    "price": 348.0,
+    "price": 349.0,
     "provider": "StayForLong"
    },
    "2027-01-16": {
-    "price": 364.0,
-    "provider": "StayForLong"
+    "price": 363.0,
+    "provider": "Vio.com"
    },
    "2027-01-17": {
     "price": 333.0,
@@ -333,11 +337,11 @@
   },
   "g13808515-d306447": {
    "2026-12-28": {
-    "price": 441.0,
+    "price": 442.0,
     "provider": "Priceline"
    },
    "2026-12-29": {
-    "price": 441.0,
+    "price": 442.0,
     "provider": "Priceline"
    },
    "2026-12-30": {
@@ -349,8 +353,8 @@
     "provider": "Priceline"
    },
    "2027-01-02": {
-    "price": 334.0,
-    "provider": "Priceline"
+    "price": 303.0,
+    "provider": "Vio.com"
    },
    "2027-01-03": {
     "price": 226.0,
@@ -373,32 +377,32 @@
     "provider": "Priceline"
    },
    "2027-01-08": {
-    "price": 328.0,
-    "provider": "StayForLong"
+    "price": 335.0,
+    "provider": "Priceline"
    },
    "2027-01-09": {
-    "price": 334.0,
+    "price": 336.0,
     "provider": "StayForLong"
    },
    "2027-01-10": {
-    "price": 217.0,
-    "provider": "StayForLong"
+    "price": 212.0,
+    "provider": "Vio.com"
    },
    "2027-01-11": {
-    "price": 388.0,
-    "provider": "Priceline"
+    "price": 256.0,
+    "provider": "StayForLong"
    },
    "2027-01-14": {
-    "price": 376.0,
+    "price": 377.0,
     "provider": "StayForLong"
    },
    "2027-01-15": {
-    "price": 259.0,
-    "provider": "StayForLong"
+    "price": 253.0,
+    "provider": "Vio.com"
    },
    "2027-01-16": {
-    "price": 259.0,
-    "provider": "StayForLong"
+    "price": 253.0,
+    "provider": "Vio.com"
    },
    "2027-01-17": {
     "price": 212.0,
@@ -406,21 +410,17 @@
    }
   },
   "g13808671-d301429": {
-   "2026-12-25": {
-    "price": 674.0,
-    "provider": "Vio.com"
-   },
    "2026-12-26": {
-    "price": 1006.0,
-    "provider": "IHG"
+    "price": 834.0,
+    "provider": "Trip.com"
    },
    "2026-12-27": {
     "price": 419.0,
     "provider": "Trip.com"
    },
    "2026-12-28": {
-    "price": 246.0,
-    "provider": "Trip.com"
+    "price": 343.0,
+    "provider": "Vio.com"
    },
    "2026-12-29": {
     "price": 249.0,
@@ -431,12 +431,12 @@
     "provider": "Trip.com"
    },
    "2026-12-31": {
-    "price": 912.0,
-    "provider": "Algotels"
+    "price": 897.0,
+    "provider": "Vio.com"
    },
    "2027-01-01": {
-    "price": 308.0,
-    "provider": "Vio.com"
+    "price": 297.0,
+    "provider": "Trip.com"
    },
    "2027-01-02": {
     "price": 260.0,
@@ -451,8 +451,8 @@
     "provider": "Trip.com"
    },
    "2027-01-05": {
-    "price": 301.0,
-    "provider": "Trip.com"
+    "price": 345.0,
+    "provider": "Vio.com"
    },
    "2027-01-06": {
     "price": 318.0,
@@ -466,16 +466,12 @@
     "price": 184.0,
     "provider": "Trip.com"
    },
-   "2027-01-09": {
-    "price": 1145.0,
-    "provider": "Trip.com"
-   },
    "2027-01-10": {
     "price": 174.0,
     "provider": "Trip.com"
    },
    "2027-01-11": {
-    "price": 184.0,
+    "price": 174.0,
     "provider": "Trip.com"
    },
    "2027-01-12": {
@@ -487,7 +483,7 @@
     "provider": "KLOOK"
    },
    "2027-01-14": {
-    "price": 174.0,
+    "price": 184.0,
     "provider": "Trip.com"
    },
    "2027-01-15": {
@@ -509,12 +505,8 @@
     "provider": "Trip.com"
    },
    "2026-12-30": {
-    "price": 383.0,
+    "price": 382.0,
     "provider": "Trip.com"
-   },
-   "2026-12-31": {
-    "price": 822.0,
-    "provider": "Vio.com"
    },
    "2027-01-01": {
     "price": 351.0,
@@ -525,7 +517,7 @@
     "provider": "Trip.com"
    },
    "2027-01-03": {
-    "price": 285.0,
+    "price": 286.0,
     "provider": "TiCATi.com"
    },
    "2027-01-04": {
@@ -546,6 +538,10 @@
    },
    "2027-01-08": {
     "price": 312.0,
+    "provider": "Trip.com"
+   },
+   "2027-01-09": {
+    "price": 370.0,
     "provider": "Trip.com"
    },
    "2027-01-10": {
@@ -577,8 +573,8 @@
     "provider": "Booking.com"
    },
    "2027-01-17": {
-    "price": 346.0,
-    "provider": "TiCATi.com"
+    "price": 372.0,
+    "provider": "Booking.com"
    }
   }
  },
